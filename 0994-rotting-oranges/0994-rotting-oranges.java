@@ -7,8 +7,6 @@ class Solution {
         Queue<int[]> q = new LinkedList<>();
         int fresh = 0;
         int time = 0;
-
-        // Add all rotten oranges and count fresh ones
         for (int i = 0; i < m; i++) {
             for (int j = 0; j < n; j++) {
 
