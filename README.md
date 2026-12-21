@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/INtruDerBoY/leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/INtruDerBoY/leetcode/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/INtruDerBoY/leetcode/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/INtruDerBoY/leetcode/tree/master/0048-rotate-image) |
 | [0056-merge-intervals](https://github.com/INtruDerBoY/leetcode/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/INtruDerBoY/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/INtruDerBoY/leetcode/tree/master/0064-minimum-path-sum) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/INtruDerBoY/leetcode/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/INtruDerBoY/leetcode/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/INtruDerBoY/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/INtruDerBoY/leetcode/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/INtruDerBoY/leetcode/tree/master/0130-surrounded-regions) |
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/INtruDerBoY/leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/INtruDerBoY/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/INtruDerBoY/leetcode/tree/master/0070-climbing-stairs) |
 | [1903-largest-odd-number-in-string](https://github.com/INtruDerBoY/leetcode/tree/master/1903-largest-odd-number-in-string) |
