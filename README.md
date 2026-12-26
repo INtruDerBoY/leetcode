@@ -577,4 +577,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/INtruDerBoY/leetcode/tree/master/0182-duplicate-emails) |
+| [1587-bank-account-summary-ii](https://github.com/INtruDerBoY/leetcode/tree/master/1587-bank-account-summary-ii) |
 <!---LeetCode Topics End-->
