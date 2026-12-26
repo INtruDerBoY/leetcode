@@ -585,4 +585,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1587-bank-account-summary-ii](https://github.com/INtruDerBoY/leetcode/tree/master/1587-bank-account-summary-ii) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/INtruDerBoY/leetcode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/INtruDerBoY/leetcode/tree/master/1978-employees-whose-manager-left-the-company) |
+| [3465-find-products-with-valid-serial-numbers](https://github.com/INtruDerBoY/leetcode/tree/master/3465-find-products-with-valid-serial-numbers) |
 <!---LeetCode Topics End-->
