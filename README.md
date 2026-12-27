@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/INtruDerBoY/leetcode/tree/master/0402-remove-k-digits) |
 | [0721-accounts-merge](https://github.com/INtruDerBoY/leetcode/tree/master/0721-accounts-merge) |
 | [1903-largest-odd-number-in-string](https://github.com/INtruDerBoY/leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [3894-traffic-signal-color](https://github.com/INtruDerBoY/leetcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -465,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/INtruDerBoY/leetcode/tree/master/0070-climbing-stairs) |
 | [0368-largest-divisible-subset](https://github.com/INtruDerBoY/leetcode/tree/master/0368-largest-divisible-subset) |
 | [1903-largest-odd-number-in-string](https://github.com/INtruDerBoY/leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [3894-traffic-signal-color](https://github.com/INtruDerBoY/leetcode/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -480,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/INtruDerBoY/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/INtruDerBoY/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/INtruDerBoY/leetcode/tree/master/3894-traffic-signal-color) |
 ## Binary Indexed Tree
 |  |
 | ------- |
