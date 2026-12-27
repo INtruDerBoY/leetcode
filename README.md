@@ -585,6 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0182-duplicate-emails](https://github.com/INtruDerBoY/leetcode/tree/master/0182-duplicate-emails) |
 | [1084-sales-analysis-iii](https://github.com/INtruDerBoY/leetcode/tree/master/1084-sales-analysis-iii) |
+| [1211-queries-quality-and-percentage](https://github.com/INtruDerBoY/leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/INtruDerBoY/leetcode/tree/master/1251-average-selling-price) |
 | [1517-find-users-with-valid-e-mails](https://github.com/INtruDerBoY/leetcode/tree/master/1517-find-users-with-valid-e-mails) |
 | [1587-bank-account-summary-ii](https://github.com/INtruDerBoY/leetcode/tree/master/1587-bank-account-summary-ii) |
