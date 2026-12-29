@@ -587,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1084-sales-analysis-iii](https://github.com/INtruDerBoY/leetcode/tree/master/1084-sales-analysis-iii) |
 | [1211-queries-quality-and-percentage](https://github.com/INtruDerBoY/leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/INtruDerBoY/leetcode/tree/master/1251-average-selling-price) |
+| [1407-top-travellers](https://github.com/INtruDerBoY/leetcode/tree/master/1407-top-travellers) |
 | [1517-find-users-with-valid-e-mails](https://github.com/INtruDerBoY/leetcode/tree/master/1517-find-users-with-valid-e-mails) |
 | [1587-bank-account-summary-ii](https://github.com/INtruDerBoY/leetcode/tree/master/1587-bank-account-summary-ii) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/INtruDerBoY/leetcode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
