@@ -585,6 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0182-duplicate-emails](https://github.com/INtruDerBoY/leetcode/tree/master/0182-duplicate-emails) |
 | [1084-sales-analysis-iii](https://github.com/INtruDerBoY/leetcode/tree/master/1084-sales-analysis-iii) |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/INtruDerBoY/leetcode/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1211-queries-quality-and-percentage](https://github.com/INtruDerBoY/leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/INtruDerBoY/leetcode/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/INtruDerBoY/leetcode/tree/master/1280-students-and-examinations) |
