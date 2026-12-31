@@ -10,4 +10,4 @@ else 0
 end )as even_sum
 from transactions 
 group by transaction_date
-order by transaction_date asc;
+order by transaction_date;
