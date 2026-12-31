@@ -589,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1211-queries-quality-and-percentage](https://github.com/INtruDerBoY/leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/INtruDerBoY/leetcode/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/INtruDerBoY/leetcode/tree/master/1280-students-and-examinations) |
+| [1393-capital-gainloss](https://github.com/INtruDerBoY/leetcode/tree/master/1393-capital-gainloss) |
 | [1407-top-travellers](https://github.com/INtruDerBoY/leetcode/tree/master/1407-top-travellers) |
 | [1517-find-users-with-valid-e-mails](https://github.com/INtruDerBoY/leetcode/tree/master/1517-find-users-with-valid-e-mails) |
 | [1587-bank-account-summary-ii](https://github.com/INtruDerBoY/leetcode/tree/master/1587-bank-account-summary-ii) |
