@@ -595,6 +595,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/INtruDerBoY/leetcode/tree/master/0176-second-highest-salary) |
 | [0180-consecutive-numbers](https://github.com/INtruDerBoY/leetcode/tree/master/0180-consecutive-numbers) |
 | [0182-duplicate-emails](https://github.com/INtruDerBoY/leetcode/tree/master/0182-duplicate-emails) |
+| [0184-department-highest-salary](https://github.com/INtruDerBoY/leetcode/tree/master/0184-department-highest-salary) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/INtruDerBoY/leetcode/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [1045-customers-who-bought-all-products](https://github.com/INtruDerBoY/leetcode/tree/master/1045-customers-who-bought-all-products) |
 | [1084-sales-analysis-iii](https://github.com/INtruDerBoY/leetcode/tree/master/1084-sales-analysis-iii) |
